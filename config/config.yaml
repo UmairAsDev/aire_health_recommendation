@@ -1,0 +1,22 @@
+
+database:
+    host: localhost
+    port: 3306
+    db_user: root
+    db_password: ""
+    db_name: aire_health
+    driver: mysql+pymysql
+    pool_size: 5
+    max_overflow: 10
+    pool_timeout: 30
+    pool_recycle: 1800
+
+
+logging:    
+    LOG_LEVEL: INFO
+    FORMAT: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+    FILE: "app.log"
+    MAX_BYTES: 10485760
+    BACKUP_COUNT:  5
+
+
